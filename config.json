@@ -1,0 +1,8 @@
+{
+  "method": "sftp",
+  "host": "20.40.202.16",
+  "port": "22",
+  "username": "myuser",
+  "password": "mypassword",
+  "local_dir": "./downloads"
+}
